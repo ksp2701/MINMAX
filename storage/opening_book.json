@@ -1,0 +1,53 @@
+{
+  "maxBookPly": 18,
+  "sourceNotes": [
+    "Built from common move frequencies in Lichess Opening Explorer and standard opening principles.",
+    "Primary references: lichess.org Opening Explorer API, chessprogramming.org Opening and Move Ordering pages."
+  ],
+  "entries": [
+    { "moves": "", "move": "e2e4", "priority": 100, "styles": ["BALANCED", "AGGRESSIVE", "POSITIONAL"] },
+    { "moves": "", "move": "d2d4", "priority": 94, "styles": ["BALANCED", "SOLID", "POSITIONAL"] },
+    { "moves": "", "move": "g1f3", "priority": 88, "styles": ["SOLID", "POSITIONAL"] },
+    { "moves": "", "move": "c2c4", "priority": 86, "styles": ["POSITIONAL"] },
+
+    { "moves": "e2e4", "move": "c7c5", "priority": 100, "styles": ["AGGRESSIVE", "BALANCED"] },
+    { "moves": "e2e4", "move": "e7e5", "priority": 97, "styles": ["BALANCED", "POSITIONAL"] },
+    { "moves": "e2e4", "move": "e7e6", "priority": 93, "styles": ["SOLID"] },
+    { "moves": "e2e4", "move": "c7c6", "priority": 90, "styles": ["SOLID"] },
+
+    { "moves": "d2d4", "move": "d7d5", "priority": 100, "styles": ["BALANCED", "SOLID", "POSITIONAL"] },
+    { "moves": "d2d4", "move": "g8f6", "priority": 96, "styles": ["BALANCED", "AGGRESSIVE"] },
+    { "moves": "d2d4", "move": "f7f5", "priority": 90, "styles": ["AGGRESSIVE"] },
+
+    { "moves": "c2c4", "move": "e7e5", "priority": 100, "styles": ["BALANCED", "AGGRESSIVE"] },
+    { "moves": "c2c4", "move": "g8f6", "priority": 97, "styles": ["SOLID", "POSITIONAL"] },
+    { "moves": "c2c4", "move": "c7c5", "priority": 93, "styles": ["BALANCED"] },
+
+    { "moves": "g1f3", "move": "d7d5", "priority": 99, "styles": ["BALANCED", "SOLID"] },
+    { "moves": "g1f3", "move": "g8f6", "priority": 96, "styles": ["BALANCED", "POSITIONAL"] },
+
+    { "moves": "e2e4 e7e5", "move": "g1f3", "priority": 100, "styles": ["BALANCED", "AGGRESSIVE", "POSITIONAL"] },
+    { "moves": "e2e4 e7e5 g1f3", "move": "b8c6", "priority": 100, "styles": ["BALANCED", "AGGRESSIVE", "SOLID", "POSITIONAL"] },
+    { "moves": "e2e4 e7e5 g1f3 b8c6", "move": "f1c4", "priority": 98, "styles": ["BALANCED", "POSITIONAL"] },
+    { "moves": "e2e4 e7e5 g1f3 b8c6 f1c4", "move": "g8f6", "priority": 96, "styles": ["BALANCED", "SOLID"] },
+
+    { "moves": "e2e4 c7c5", "move": "g1f3", "priority": 100, "styles": ["BALANCED", "AGGRESSIVE"] },
+    { "moves": "e2e4 c7c5 g1f3", "move": "d7d6", "priority": 98, "styles": ["BALANCED", "SOLID"] },
+    { "moves": "e2e4 c7c5 g1f3 d7d6", "move": "d2d4", "priority": 99, "styles": ["BALANCED", "AGGRESSIVE"] },
+    { "moves": "e2e4 c7c5 g1f3 d7d6 d2d4", "move": "c5d4", "priority": 99, "styles": ["BALANCED", "AGGRESSIVE", "SOLID"] },
+    { "moves": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4", "move": "f3d4", "priority": 99, "styles": ["BALANCED", "AGGRESSIVE"] },
+
+    { "moves": "d2d4 d7d5", "move": "c2c4", "priority": 100, "styles": ["BALANCED", "POSITIONAL"] },
+    { "moves": "d2d4 d7d5 c2c4", "move": "e7e6", "priority": 98, "styles": ["SOLID", "BALANCED"] },
+    { "moves": "d2d4 d7d5 c2c4 e7e6", "move": "b1c3", "priority": 96, "styles": ["BALANCED", "POSITIONAL"] },
+
+    { "moves": "d2d4 g8f6", "move": "c2c4", "priority": 100, "styles": ["BALANCED", "POSITIONAL"] },
+    { "moves": "d2d4 g8f6 c2c4", "move": "g7g6", "priority": 98, "styles": ["AGGRESSIVE", "BALANCED"] },
+    { "moves": "d2d4 g8f6 c2c4 g7g6", "move": "b1c3", "priority": 97, "styles": ["BALANCED", "POSITIONAL"] },
+
+    { "moves": "c2c4 e7e5", "move": "b1c3", "priority": 98, "styles": ["POSITIONAL", "BALANCED"] },
+    { "moves": "c2c4 e7e5 b1c3", "move": "g8f6", "priority": 95, "styles": ["BALANCED", "SOLID"] },
+    { "moves": "c2c4 e7e5 b1c3 g8f6", "move": "g2g3", "priority": 93, "styles": ["POSITIONAL", "SOLID"] }
+  ]
+}
+

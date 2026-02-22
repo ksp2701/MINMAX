@@ -1,0 +1,29 @@
+{
+  "scenarios": [
+    {
+      "name": "King_vs_King_Draw",
+      "fen": "4k3/8/8/8/8/8/8/4K3 w - - 0 1",
+      "learningPerspective": "WHITE",
+      "maxPlies": 80
+    },
+    {
+      "name": "King_Rook_vs_King",
+      "fen": "8/8/4k3/8/8/8/8/6KR w - - 0 1",
+      "learningPerspective": "WHITE",
+      "maxPlies": 80
+    },
+    {
+      "name": "King_Queen_vs_King",
+      "fen": "8/8/4k3/8/8/8/8/6KQ w - - 0 1",
+      "learningPerspective": "WHITE",
+      "maxPlies": 80
+    },
+    {
+      "name": "King_Pawn_vs_King",
+      "fen": "8/4k3/8/4P3/3K4/8/8/8 w - - 0 1",
+      "learningPerspective": "WHITE",
+      "maxPlies": 80
+    }
+  ]
+}
+

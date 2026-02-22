@@ -1,0 +1,10 @@
+{
+  "alpha": 0.01,
+  "intelligenceCount": 19,
+  "weights": {
+    "CENTER_CONTROL": 0.19937500000000002,
+    "MOBILITY": 2.96425,
+    "MATERIAL": 25.0,
+    "KING_SAFETY": 0.35250000000000004
+  }
+}
